@@ -1,0 +1,12 @@
+name: unstirred_uf
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pytorch=2.10.0
+  - numpy=2.4.3
+  - pandas=3.0.1
+  - scipy=1.17.1
+  - matplotlib=3.10.8
+  - jupyterlab=4.5.6
+  - ipykernel=7.2.0
