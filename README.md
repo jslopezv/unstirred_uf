@@ -1,6 +1,6 @@
 # Concentration Polarization in Unstirred Ultrafiltration of Polymer-Containing Solutions: Parameter Identification with Physics-Informed Neural Networks (PINNs)
 
-José Sebastián López-Vélez, Manuel Palencia
+José Sebastián López-Vélez
 
 Code, data and trained models that accompany the article. The framework identifies the thickness of the concentration boundary layer, $\delta$, and the specific resistance coefficient, $\alpha_{pol}$, for the unstirred dead-end ultrafiltration of poly(vinyl alcohol) (PVA)–water solutions on polyethersulfone (PES) membranes at steady state. It comprises three networks:
 
