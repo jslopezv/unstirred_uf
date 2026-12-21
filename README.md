@@ -2,6 +2,8 @@
 
 José Sebastián López-Vélez
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25099705.svg)](https://doi.org/10.5281/zenodo.25099705)
+
 Code, data and trained models that accompany the article. The framework identifies the thickness of the concentration boundary layer, $\delta$, and the specific resistance coefficient, $\alpha_{pol}$, for the unstirred dead-end ultrafiltration of poly(vinyl alcohol) (PVA)–water solutions on polyethersulfone (PES) membranes at steady state. It comprises three networks:
 
 - **PINN1** (inverse problem): identifies one global $\delta$ and one $\alpha_{pol}$ per combination of bulk concentration $C_{2b}$ and applied pressure $\Delta P$ from the measured permeate flux $J_v$.
